@@ -11,7 +11,7 @@ DROP FUNCTION IF EXISTS get_country_clients_cnt;
 DROP TRIGGER IF EXISTS trg_booking_insert;
 DROP TRIGGER IF EXISTS trg_booking_delete;
 
-1. Хранимые процедуры
+-- 1. Хранимые процедуры
 
 CREATE TABLE IF NOT EXISTS stats_history (
     id INT AUTO_INCREMENT PRIMARY KEY,
@@ -63,7 +63,7 @@ END //
 
 DELIMITER ;
 
- 2. Функции
+-- 2. Функции
 
 DELIMITER //
 
@@ -97,7 +97,7 @@ END //
 
 DELIMITER ;
 
-3. Триггеры
+-- 3. Триггеры
 
 CREATE TABLE IF NOT EXISTS hotel_stats (
     hotel_code VARCHAR(4) PRIMARY KEY,
@@ -130,7 +130,7 @@ END //
 
 DELIMITER ;
 
-4. Курсоры
+-- 4. Курсоры
 
 DELIMITER //
 
